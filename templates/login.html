@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>EduGuard Login</title>
+  <style>
+    body{
+      background:#0b1020;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      height:100vh;
+      font-family:Arial;
+    }
+
+    .login-box{
+      background:#11182d;
+      padding:40px;
+      border-radius:15px;
+      width:320px;
+      box-shadow:0 0 20px rgba(0,0,0,0.4);
+    }
+
+    h2{
+      color:white;
+      text-align:center;
+      margin-bottom:25px;
+    }
+
+    input{
+      width:100%;
+      padding:12px;
+      margin:10px 0;
+      border:none;
+      border-radius:8px;
+      background:#1c2742;
+      color:white;
+    }
+
+    button{
+      width:100%;
+      padding:12px;
+      border:none;
+      border-radius:8px;
+      background:#4f7cff;
+      color:white;
+      font-weight:bold;
+      cursor:pointer;
+      margin-top:10px;
+    }
+
+    button:hover{
+      background:#3d68e6;
+    }
+  </style>
+</head>
+<body>
+
+<div class="login-box">
+  <h2>EduGuard Login</h2>
+
+  <form action="/login" method="POST">
+    <input type="text" name="username" placeholder="Username" required>
+
+    <input type="password" name="password" placeholder="Password" required>
+
+    <button type="submit">Login</button>
+    <a href="/signup-page">Create New Account</a>
+  </form>
+</div>
+
+</body>
+</html>
